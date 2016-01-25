@@ -13,7 +13,20 @@ Wünsche/Ideen von Anwendern:
  - Cleanup Entries beim Fetch und Import ist gewünscht (alle Punkte am Ende des Entries löschen)
  - Integrity checks sind konvers diskutiert (bspw. Seitenzahlabkürzungen). Evtl im BibLatex-Manual nach Integritätschecks schauen.
  - Auto-Download ist akzeptabel auch aus Nutzersicht
+ - Customizing von Bibtex keys ist für Nutzer nicht relevant
 
 Gruppenfunktionalität:
  - Einführung einer Default-Gruppe für unkategorisierte Entries
  - Gewünscht ist die Differenz zwischen zwei Gruppen anzeigen zu können
+
+Importfunktionalität:
+ - Import vom Clipboard wäre hilfreich
+
+Plugins:
+ - Rauswurf von Plugins scheint kein Problem zu sein
+
+CloudRef:
+ - Könnte mit Bibtex-Format problematisch ein (Zotero-Format ist da besser, weil verschiedene Aspekte normalisiert sind)
+
+CitationStyles:
+ - Am wichtigsten sind letztendlich APA und Chicago
