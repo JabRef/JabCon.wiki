@@ -14,13 +14,20 @@ Wünsche/Ideen von Anwendern:
  - Integrity checks sind konvers diskutiert (bspw. Seitenzahlabkürzungen). Evtl im BibLatex-Manual nach Integritätschecks schauen.
  - Auto-Download ist akzeptabel auch aus Nutzersicht
  - Customizing von Bibtex keys ist für Nutzer nicht relevant
+ - Nutzung der Kommandozeile ist nicht relevant
+ - Bilder einbinden ist nicht relevant
+ - Web-Version eher nicht erwünscht
+ - Für Geisteswissenschaftler wäre bessere Word/LibreOffice-Unterstützung wünschenswert
+ - Auf der Webseite beschreiben "Was macht JabRef einzigartig" (zum Abgrenzen gegenüber Zotero)
 
 Gruppenfunktionalität:
  - Einführung einer Default-Gruppe für unkategorisierte Entries
  - Gewünscht ist die Differenz zwischen zwei Gruppen anzeigen zu können
 
-Importfunktionalität:
+Import/Exportfunktionalität:
  - Import vom Clipboard wäre hilfreich
+ - Import im Tool ist wichtiger als Export (JabRef als Datenbankverwaltungstool)
+ - Als Export ist im Grunde das reine Bibtex Format, sowie RIS ausreichend
 
 Plugins:
  - Rauswurf von Plugins scheint kein Problem zu sein
