@@ -37,3 +37,9 @@ CloudRef:
 
 CitationStyles:
  - Am wichtigsten sind letztendlich APA und Chicago
+
+LibreOffice-Integration:
+ - Feature-Request: Bei Klick auf Literatureintrag in LibreOffice, Öffnen des in JabRef-verlinkten PDFs
+
+Feature-Requests:
+ - Einstellung der Höhen der Texteingabefelder im EntryEditor
