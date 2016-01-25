@@ -42,4 +42,4 @@ LibreOffice-Integration:
  - Feature-Request: Bei Klick auf Literatureintrag in LibreOffice, Öffnen des in JabRef-verlinkten PDFs
 
 Feature-Requests:
- - Einstellung der Höhen der Texteingabefelder im EntryEditor
+ - Einstellung der Höhen der Texteingabefelder im EntryEditor soll verstellbar sein (oder am besten einzeilig, damit man mehr von der Tabelle sieht)
